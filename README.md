@@ -6,14 +6,15 @@ This project applies classical graph algorithms to optimally assign patients to 
 
 ## Features
 - Assigns patients to hospitals without exceeding capacities.
-- Optionally minimizes travel distance for ambulances.
+- Minimizes travel distance for ambulances.
 - Classifies and orders patients based on emergency severity.
 - Implements multiple graph algorithms for allocation and optimization.
 
 ## Algorithms Used
-- *Ford-Fulkerson / Edmonds-Karp (Max Flow):* Determines the maximum number of patients that can be assigned.
-- *BFS:* Finds augmenting paths in the residual network.
-- *Dijkstra:* Computes shortest paths between patients and hospitals.
+- Ford-Fulkerson / Edmonds-Karp (Max Flow) – Finds maximum patients that can be assigned respecting capacities.
+- BFS – Efficiently finds augmenting paths in the residual graph.
+- Dijkstra – Computes shortest paths to assign patients to nearest hospitals
+
 
 ## Implementation
 - Language: *C++*
